@@ -23,3 +23,6 @@
 * `DELETE /api/posts/:post_id/comments/:comment_id/likes` - unlike a `comment`
 * `DELETE /api/posts/:post_id/likes` - unlike a `post`
 * `POST /api/posts/:post_id/likes` - like a `post`
+
+### `friend requests`
+* `GET /api/requests` - index of friend requesters (`users` index filtered by `friendships` associations)

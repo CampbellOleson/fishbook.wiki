@@ -19,7 +19,6 @@
 * `GET /api/posts/:post_id/comments` - returns all `comment`s for a particular `post`
 * `GET /api/posts/:post_id/comments` - returns all `comment`s for a particular `comment`
 * `POST /api/posts/:post_id/comments` - creates a `comment` on a `post`
-* `POST /api/posts/:post_id/comments/:comment_id` - creates a `comment` on a `comment`
 * `DELETE /api/posts/:post_id/comments` - deletes a `comment`
 
 ### `likes`

@@ -38,9 +38,10 @@
 | `id`                  | integer        | not null, primary keys        |
 | `requester_user_id`   | integer        | not null, indexed, foreign key|
 | `requested_user_id`   | integer        | not null, indexed, foreign key|
-| `status`              | string         | not null                      |
+| `status`              | string         | not null, options => ["pending","accepted","denied"]|
 |  `created_at`         | datetime       | not null                 |
 |  `updated_at`         | datetime       | not null                 |
+### friends status defaults to "pending"
 
 ## `likes`
 | Column name         | Data type      | Details                       |

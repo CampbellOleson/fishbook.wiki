@@ -32,7 +32,7 @@
 |  `created_at`         | datetime       | not null                 |
 |  `updated_at`         | datetime       | not null                 |
 
-## `friends`
+## `friendships`
 | Column name         | Data type      | Details                       |
 |     :---:           |     :---:      |     :---:                     |
 | `id`                  | integer        | not null, primary keys        |

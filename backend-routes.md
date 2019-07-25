@@ -2,7 +2,6 @@
 * `GET api/users` - returns friends list (`users` index filtered by `data`/`params`)
 * `POST api/users` - sign up
 * `GET api/users/:user_id` - returns user show page
-* how do implement/draw routes for a `search feature` ?
 
 ### `session`
 * `POST /api/session` - log in

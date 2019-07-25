@@ -1,7 +1,6 @@
 ```
 { 
  entities: {
-
     users: {
       1: {
         id: 1,
@@ -31,7 +30,6 @@
         cover_photo_id: 6
       }
     },
-
     posts: {
       1: {
         id: 1,
@@ -55,7 +53,6 @@
         like_ids: [1,3,2,6,7,2,4]
       }
     },
-
     comments: {
       1: {
         id: 1,
@@ -85,7 +82,6 @@
         like_ids: [1,3,2,4]
       }
     },
-
     likes: {
       1: {
         id: 1,
@@ -145,16 +141,13 @@
       }
     }
   },
-
   ui: {
     loading: true/false
   },
-
   errors: {
     login: ["Incorrect username/password combination"],
     postForm: ["Post body cannot be blank"],
   },
-
   session: { currentUserId: 25 }
 }
 ```

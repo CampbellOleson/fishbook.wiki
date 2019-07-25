@@ -41,7 +41,7 @@
 | `status`              | string         | not null, options => ["pending","accepted","denied"]|
 |  `created_at`         | datetime       | not null                 |
 |  `updated_at`         | datetime       | not null                 |
-friends `status` defaults to "pending"
+### `status` defaults to "pending"
 
 ## `likes`
 | Column name         | Data type      | Details                       |

@@ -1,5 +1,6 @@
-{
+# Sample State
 
+{
   entities: {
 
     users: {

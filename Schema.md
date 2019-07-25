@@ -4,7 +4,7 @@
 |     :---:             |     :---:      |     :---:                |
 | `id`                  | integer        | not null, primary keys   |
 | `username`            | string         | not null, indexed        |
-| phone_number          | TBD            | not null, indexed, unique|
+| `phone_number`          | TBD            | not null, indexed, unique|
 | `bio `                | string         |                          |
 |   `password_digest`   | string         | not null                 |
 |  `session_token`      | string         |not null, indexed, unique |
@@ -22,7 +22,7 @@
 |  `updated_at`         | datetime       | not null                 |
 
 
-## comments
+## `comments`
 | Column name         | Data type      | Details                       |
 |     :---:           |     :---:      |     :---:                     |
 | `id`                  | integer        | not null, primary keys        |
@@ -32,7 +32,7 @@
 |  `created_at`         | datetime       | not null                 |
 |  `updated_at`         | datetime       | not null                 |
 
-## friends
+## `friends`
 | Column name         | Data type      | Details                       |
 |     :---:           |     :---:      |     :---:                     |
 | `id`                  | integer        | not null, primary keys        |
@@ -42,7 +42,7 @@
 |  `created_at`         | datetime       | not null                 |
 |  `updated_at`         | datetime       | not null                 |
 
-## likes
+## `likes`
 | Column name         | Data type      | Details                       |
 |     :---:           |     :---:      |     :---:                     |
 | `id`                  | integer        | not null, primary keys        |
@@ -52,7 +52,7 @@
 |  `created_at`         | datetime       | not null                 |
 |  `updated_at`         | datetime       | not null                 |
 
-## photos
+## `photos`
 | Column name         | Data type      | Details                       |
 |     :---:           |     :---:      |     :---:                     |
 | `id`                  | integer        | not null, primary keys        |

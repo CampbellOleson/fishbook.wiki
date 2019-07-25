@@ -1,5 +1,5 @@
 # Database Schema
-##>  users
+## >  users
 | Column name         | Data type      | Details                  |
 |     :---:           |     :---:      |     :---:                |
 | id                  | integer        | not null, primary keys   |

@@ -14,8 +14,8 @@
 ## `posts`
 | Column name         | Data type      | Details                       |
 |     :---:           |     :---:      |     :---:                     |
-| `id`              | integer        | not null, primary keys        |
-| `body`                | string         | not null                      |
+| `id`                  | integer        | not null, primary keys        |
+| `body`                | text        | not null                      |
 | `poster_id`           | integer        | not null, indexed, foreign key|
 | `location_url`        | string         |                               |
 |  `created_at`         | datetime       | not null                 |

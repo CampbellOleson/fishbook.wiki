@@ -33,6 +33,7 @@
 |  `updated_at`         | datetime       | not null                 |
 
 ## `friends`
+### `status` defaults to "pending"
 | Column name         | Data type      | Details                       |
 |     :---:           |     :---:      |     :---:                     |
 | `id`                  | integer        | not null, primary keys        |
@@ -41,7 +42,7 @@
 | `status`              | string         | not null, options => ["pending","accepted","denied"]|
 |  `created_at`         | datetime       | not null                 |
 |  `updated_at`         | datetime       | not null                 |
-### `status` defaults to "pending"
+
 
 ## `likes`
 | Column name         | Data type      | Details                       |

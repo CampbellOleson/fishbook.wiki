@@ -4,7 +4,7 @@
 |     :---:             |     :---:      |     :---:                |
 | `id`                  | integer        | not null, primary keys   |
 | `username`            | string         | not null, indexed        |
-| `phone_number`          | TBD            | not null, indexed, unique|
+| `phone`               | TBD            | not null, indexed, unique|
 | `bio `                | string         |                          |
 |   `password_digest`   | string         | not null                 |
 |  `session_token`      | string         |not null, indexed, unique |

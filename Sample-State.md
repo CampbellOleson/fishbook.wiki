@@ -4,8 +4,7 @@
 
 {
   entities: {
-
-    users: {
+  users: {
       1: {
         id: 1,
         username: "jon doe",

@@ -27,3 +27,5 @@
 
 ### `friend requests`
 * `GET /api/requests` - index of friend requesters (`users` index filtered by `friendships` associations)
+* `POST /api/requests` - creates a friend request 
+* `PATCH /api/requests/:request_id` - updates a friend request status

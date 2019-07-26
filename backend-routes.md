@@ -8,19 +8,20 @@
 * `DELETE /api/session` - log out
 
 ### `posts`
-* `GET /api/posts` - returns feed (`posts index` filtered by `data`/`params`)
-* `GET /api/users/:user_id/posts` - returns all posts for a particular `user`
+* `GET /api/posts` - returns feed (`posts index` filtered by `data`/`params`) - sends associated `comments`
+* `GET /api/users/:user_id/posts` - returns all posts for a particular `user` - sends associated `comments`
 * `POST /api/posts` - create a `post`
-* `PATCH /api/posts` - edit a `post`
-* `DELETE /api/posts` - delete a `post`
+* `PATCH /api/posts/:post_id` - edit a `post`
+* `DELETE /api/posts/:post_id` - delete a `post`
 
 ### `comments`
 * `POST /api/posts/:post_id/comments` - creates a `comment` (optionally nested under `parent comment`)
-* `DELETE /api/posts/:post_id/comments` - deletes a `comment`
+* `DELETE /api/comments/:comment_id` - deletes a `comment`
+* `PATCH /api/comments/:comment_id` - updates a `comment`
 
 ### `likes`
-* `POST /api/posts/:post_id/comments/:comment_id/likes` - like a `comment`
-* `DELETE /api/posts/:post_id/comments/:comment_id/likes` - unlike a `comment`
+* `POST /api/comments/:comment_id/likes` - like a `comment`
+* `DELETE /api/comments/:comment_id/likes` - unlike a `comment`
 * `DELETE /api/posts/:post_id/likes` - unlike a `post`
 * `POST /api/posts/:post_id/likes` - like a `post`
 

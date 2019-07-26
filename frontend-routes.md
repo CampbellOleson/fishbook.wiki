@@ -9,22 +9,23 @@ The following routes, defined in `App`, will render components between NavBar an
 
 * `/`
    * `splash` - when signed out
-     * `create account` component
-     * `sign in` component
-   * `post form` component
+     * `create account` form component
+     * `sign in` form component
+   * `create post` form component
    * `feed index` - when signed in
-     * `feed index item`
+     * `PostIndexItem`
 
 * `/users/:user_id`
-   * `user profile component`
+   * `UserProfileComponent`
    * `posts index` 
-     * `posts index item`
+     * `PostIndexItem`
 
 * `/users/:user_id/friends`
    * `user friends index`
-     * `user profile` link component
+     * `FriendIndexItem` - links to `UserProfileComponent`
 
 * `/users/:user_id/requests`
    * `user friend requests modal component` - filtered on backend
+     * `FriendRequestIndexItem` - has `accept` and `decline` buttons and link to `UserProfileComponent`
 
 

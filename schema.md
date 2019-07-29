@@ -3,7 +3,8 @@
 | Column name           | Data type      | Details                  |
 |     :---:             |     :---:      |     :---:                |
 | `id`                  | integer        | not null, primary keys   |
-| `username`            | string         | not null, indexed        |
+| `fname`               | string         | not null, indexed        |
+| `lname`               | string         | not null, indexed        |
 | `phone`               | string         | not null, indexed, unique|
 | `bio `                | string         |                          |
 |   `password_digest`   | string         | not null                 |

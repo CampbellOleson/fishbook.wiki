@@ -1,7 +1,9 @@
 ### `user`
 * `GET api/users` - returns friends list (`users` index filtered by `data`/`params`)
 * `POST api/users` - sign up
-* `GET api/users/:user_id` - returns user show page
+* `GET api/users/:user_id` - returns `user show page`
+* `DELETE api/users/:user_id` - deletes a `user` from the database
+* `PATCH api/users/:user_id` - updates a `user`'s attributes
 
 ### `session`
 * `POST /api/session` - log in

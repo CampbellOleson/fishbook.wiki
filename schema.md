@@ -39,7 +39,7 @@
 | `id`                  | integer        | not null, primary keys        |
 | `requester_id`   | integer        | not null, indexed, foreign key|
 | `requested_id`   | integer        | not null, indexed, foreign key|
-| `status`              | string         | not null, default: "pending", options => ["pending","accepted","denied"]|
+| `pending`              | boolean        | not null, default: true |
 |  `created_at`         | datetime       | not null                 |
 |  `updated_at`         | datetime       | not null                 |
 
